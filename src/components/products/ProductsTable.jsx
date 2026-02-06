@@ -1,7 +1,6 @@
 import { motion } from 'framer-motion';
 import { Edit, Search, Trash2 } from 'lucide-react';
 import { useState } from 'react';
-import logo from '../../assets/smart-watch.jpg';
 
 const PRODUCT_DATA = [
   {
@@ -104,7 +103,7 @@ const ProductsTable = () => {
                 >
                   <td className={tdStyles}>
                     <img
-                      src={logo}
+                      src='/smart-watch.jpg'
                       alt='Product image'
                       className='size-10 rounded-full'
                     />

@@ -1,5 +1,4 @@
 import { User } from 'lucide-react';
-import userImg from '../../assets/lookingUpwards.jpeg';
 import SettingSection from './SettingSection';
 
 const Profile = () => {
@@ -7,7 +6,7 @@ const Profile = () => {
     <SettingSection icon={User} title={'Profile'}>
       <div className='flex flex-col sm:flex-row items-center mb-6'>
         <img
-          src={userImg}
+          src='/LookingUpwards.jpeg'
           alt='Profile'
           className='rounded-full w-20 h-20 object-cover mr-4'
         />
